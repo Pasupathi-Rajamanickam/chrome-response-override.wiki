@@ -19,6 +19,9 @@ Ex. If you want to add new node in json.
 Find: "existingNode":"existingValue" 
 Replace: "existingNode":"existingValue", "newNode": "newValue"
 
+## Special Variable
+1. Find: `~NO_API~` direct replace, no remote call.
+
 How This works: This devtools extension add network break point and listen to URL contains the user input Make API Client call and get response. Do Find and Replace on top of response. Serve the replaced response.
 
 Project space: https://github.com/Pasupathi-Rajamanickam/chrome-response-override
